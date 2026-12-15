@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mechanics Questions</title>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 18px;
+      line-height: 1.45;
+      color: #111;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    .question {
+      margin-bottom: 36px;
+    }
+    .q-header {
+      display: flex;
+      gap: 14px;
+      align-items: baseline;
+    }
+    .q-num {
+      font-weight: bold;
+      min-width: 24px;
+    }
+    .figure-box {
+      text-align: center;
+      margin: 18px 0 22px 0;
+    }
+    .figure-caption {
+      font-weight: bold;
+      margin-top: 6px;
+      font-size: 17px;
+    }
+    .part-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin: 12px 0;
+    }
+    .part-left {
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+    .marks {
+      font-weight: bold;
+      margin-left: 16px;
+      white-space: nowrap;
+    }
+    .marks-sq {
+      font-weight: normal;
+      margin-left: 16px;
+      white-space: nowrap;
+    }
+    .stmt {
+      margin: 14px 0 8px 0;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #ccc;
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Question 1 -->
+  <div class="question">
+    <div class="q-header">
+      <div class="q-num">1.</div>
+      <div>
+        <div class="figure-box">
+          <svg width="460" height="255" viewBox="0 0 460 255" xmlns="http://www.w3.org/2000/svg" aria-label="Figure 4">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#111" />
+              </marker>
+            </defs>
+
+            <!-- Horizontal dashed line through O -->
+            <line x1="50" y1="205" x2="175" y2="205" stroke="#111" stroke-width="1.5" stroke-dasharray="6,4" />
+
+            <!-- Trajectory curve from O through peak to A -->
+            <path d="M 105 205 C 125 22, 315 22, 358 135" fill="none" stroke="#111" stroke-width="1.8" />
+
+            <!-- Velocity vector at O -->
+            <line x1="105" y1="205" x2="117" y2="142" stroke="#111" stroke-width="1.6" marker-end="url(#arrow)" />
+
+            <!-- Angle theta arc at O -->
+            <path d="M 132 205 A 27 27 0 0 0 128 191" fill="none" stroke="#111" stroke-width="1.4" />
+
+            <!-- Horizontal dashed line through A -->
+            <line x1="358" y1="135" x2="432" y2="135" stroke="#111" stroke-width="1.5" stroke-dasharray="6,4" />
+
+            <!-- Velocity vector at A (45 degrees below horizontal) -->
+            <line x1="358" y1="135" x2="396" y2="173" stroke="#111" stroke-width="1.6" marker-end="url(#arrow)" />
+
+            <!-- Angle 45 deg arc at A -->
+            <path d="M 384 135 A 26 26 0 0 1 376 153" fill="none" stroke="#111" stroke-width="1.4" />
+
+            <!-- Labels -->
+            <text x="102" y="224" font-family="Times New Roman, serif" font-style="italic" font-size="18" text-anchor="middle">O</text>
+            <text x="56" y="165" font-family="Times New Roman, serif" font-size="17">
+              <tspan font-style="italic">u</tspan><tspan dx="3">m s</tspan><tspan dy="-6" font-size="12">−1</tspan>
+            </text>
+            <text x="142" y="198" font-family="Times New Roman, serif" font-size="17">
+              <tspan font-style="italic">θ</tspan><tspan dy="-6" font-size="12">°</tspan>
+            </text>
+
+            <text x="345" y="142" font-family="Times New Roman, serif" font-style="italic" font-size="18" text-anchor="end">A</text>
+            <text x="394" y="152" font-family="Times New Roman, serif" font-size="16">45°</text>
+            <text x="400" y="176" font-family="Times New Roman, serif" font-size="17">
+              6 m s<tspan dy="-6" font-size="12">−1</tspan>
+            </text>
+          </svg>
+          <div class="figure-caption">Figure 4</div>
+        </div>
+
+        <p class="stmt">
+          At time $t = 0$, a particle $P$ of mass $0.7\text{ kg}$ is projected with speed $u\text{ m s}^{-1}$ from a fixed point $O$ at an angle $\theta^\circ$ to the horizontal. The particle moves freely under gravity. At time $t = 2\text{ seconds}$, $P$ passes through the point $A$ with speed $6\text{ m s}^{-1}$ and is moving downwards at $45^\circ$ to the horizontal, as shown in Figure 4.
+        </p>
+
+        <p class="stmt">Find</p>
+
+        <div class="part-row">
+          <div class="part-left">
+            <span>(a)</span>
+            <span>the value of $\theta$,</span>
+          </div>
+          <span class="marks">(6)</span>
+        </div>
+
+        <div class="part-row">
+          <div class="part-left">
+            <span>(b)</span>
+            <span>the kinetic energy of $P$ as it reaches the highest point of its path.</span>
+          </div>
+          <span class="marks">(3)</span>
+        </div>
+
+        <p class="stmt">
+          For an interval of $T\text{ seconds}$, the speed, $v\text{ m s}^{-1}$, of $P$ is such that $v \leqslant 6$
+        </p>
+
+        <div class="part-row">
+          <div class="part-left">
+            <span>(c)</span>
+            <span>Find the value of $T$.</span>
+          </div>
+          <span class="marks">(5)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- Question 2 -->
+  <div class="question">
+    <div class="q-header">
+      <div class="q-num">2.</div>
+      <div style="flex: 1;">
+        <div class="part-row" style="margin-top: 0;">
+          <div class="part-left">
+            <span>A small ball $B$ is projected with speed $30\text{ m s}^{-1}$ at an angle of $60^\circ$ to the horizontal from a point on horizontal ground. Find the time after projection when the speed of $B$ is $25\text{ m s}^{-1}$ for the second time.</span>
+          </div>
+          <span class="marks-sq">[4]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
